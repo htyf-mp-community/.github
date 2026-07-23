@@ -20,7 +20,7 @@
 
 * 🎓 多套开发模板，开箱即用、快速立项
 * 📱 支持 ✨ [React Native](https://reactnative.dev/) 开发跨端应用（iOS / Android / H5 / 红糖云服小程序）
-* 🌐 支持 ✨ [Taro](https://taro.jd.com/) 生态开发，复用前端技术栈快速构建多端应用，轻松实现 H5 / 小程序 / 红糖云服小程序一体化开发
+* 🌐 支持 ✨ [Taro](https://github.com/NervJS/taro) 生态开发，复用前端技术栈快速构建多端应用，轻松实现 H5 / 小程序 / 红糖云服小程序一体化开发
 * 🎮 支持 ✨ [Godot](https://godotengine.org/zh-cn/) 开发小游戏（iOS / Android / H5 / 微信 / 红糖云服小游戏）
 
 **关键词：** 小程序开发、小游戏开发、编程学习、React Native、前端开发、MVP开发、副业开发、独立开发者、跨平台开发、JavaScript、Web开发、App开发、游戏制作、开源项目、创意开发
