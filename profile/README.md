@@ -16,7 +16,7 @@
 作为开发者工具，你可以使用 JavaScript 和 React 创建具有交互式手势与图形的体验。
 
 > ✨ 注意：建议具备一定编程经验  
-> ✨ 技术规格：此版本使用 React Native 0.83.4
+> ✨ 技术规格：此版本使用 React Native 0.86.0
 
 * 🎓 多套开发模板，开箱即用、快速立项
 * 📱 支持 ✨ [React Native](https://reactnative.dev/) 开发跨端应用（iOS / Android / H5 / 红糖云服小程序）
