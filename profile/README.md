@@ -13,4 +13,4 @@ Supports **React Native, Taro, and Godot**. Start with a template, build, publis
 🛠 **开发你的下一个创意** · Bring your next idea to life  
 🎮 **发现实用工具与有趣游戏** · Discover useful tools and fun games
 
-**[立即体验 · Explore Now](https://mp.dagouzhi.com/)** ｜ **[开始开发 · Start Building](https://mp.dagouzhi.com/docs/GETTING-STARTED)**
+**[立即体验 · Explore Now](https://mp.dagouzhi.com/)** ｜ **[开始开发 · Start Building](https://mp.dagouzhi.com/docs)**
