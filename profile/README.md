@@ -13,10 +13,10 @@
 
 | 技术栈 | 实战教程 |
 | --- | --- |
-| React Native | [做一个待办清单](https://mp.dagouzhi.com/zh-CN/docs/todolist-workflow) |
-| Taro | [复用微信小程序代码](https://mp.dagouzhi.com/zh-CN/docs/taro-workflow) |
-| Godot | [做一个蓄力跳跃游戏](https://mp.dagouzhi.com/zh-CN/docs/jump-game-workflow) |
-| Cocos Creator | [真机运行游戏场景](https://mp.dagouzhi.com/zh-CN/docs/cocos-workflow) |
+| React Native | [制作待办清单](https://mp.dagouzhi.com/zh-CN/docs/todolist-workflow) |
+| Taro | [迁移微信小程序](https://mp.dagouzhi.com/zh-CN/docs/taro-workflow) |
+| Godot | [蓄力跳跃小游戏](https://mp.dagouzhi.com/zh-CN/docs/jump-game-workflow) |
+| Cocos Creator | [真机运行游戏](https://mp.dagouzhi.com/zh-CN/docs/cocos-workflow) |
 
 在电脑上运行 [HTYF CLI](https://github.com/htyf-mp-community/htyf-cli)，按提示选择模板。已有项目可以直接看 [迁移教程](https://mp.dagouzhi.com/zh-CN/docs/ai-migration)。
 
