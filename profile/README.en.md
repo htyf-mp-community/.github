@@ -28,7 +28,7 @@ npx @htyf-mp/cli
 
 - **Build** · [CLI and templates](https://github.com/htyf-mp-community/htyf-cli) · [DevTools](https://github.com/htyf-mp-community/htyf-devtools) · [Migration tools](https://github.com/htyf-mp-community/htyf-skills)
 - **Taro** · [Compiler plugins and runtime](https://github.com/htyf-mp-community/htyf-taro) · [UI components](https://github.com/htyf-mp-community/taro-ui)
-- **Examples** · [Sample app catalog](https://github.com/htyf-mp-community/demo) · [JS SDK guide](https://mp.dagouzhi.com/en/docs/js-sdk-workflow)
+- **Examples** · [App and game sources](https://github.com/htyf-mp-demos) · [Sample app catalog](https://github.com/htyf-mp-demos/demo) · [JS SDK guide](https://mp.dagouzhi.com/en/docs/js-sdk-workflow)
 
 Share your project or ask a question in [Discussions](https://github.com/orgs/htyf-mp-community/discussions). For bug reports, include your device model, OS version and steps to reproduce the problem.
 

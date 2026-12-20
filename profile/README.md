@@ -28,7 +28,7 @@ npx @htyf-mp/cli
 
 - **开发**　[CLI 与模板](https://github.com/htyf-mp-community/htyf-cli) · [开发助手](https://github.com/htyf-mp-community/htyf-devtools) · [迁移工具](https://github.com/htyf-mp-community/htyf-skills)
 - **Taro**　[编译插件与运行时](https://github.com/htyf-mp-community/htyf-taro) · [UI 组件库](https://github.com/htyf-mp-community/taro-ui)
-- **示例**　[示例应用源](https://github.com/htyf-mp-community/demo) · [JS SDK 指南](https://mp.dagouzhi.com/zh-CN/docs/js-sdk-workflow)
+- **示例**　[应用与游戏源码](https://github.com/htyf-mp-demos) · [示例应用源](https://github.com/htyf-mp-demos/demo) · [JS SDK 指南](https://mp.dagouzhi.com/zh-CN/docs/js-sdk-workflow)
 
 欢迎到 [Discussions](https://github.com/orgs/htyf-mp-community/discussions) 分享作品或提问。遇到问题时，请附上设备型号、系统版本和复现步骤，方便大家一起排查。
 
